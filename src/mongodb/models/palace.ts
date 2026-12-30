@@ -1,6 +1,6 @@
 import mongoose, { Document } from "mongoose";
 
-export interface MongoPalace extends Document {
+export interface MongoPalace extends Omit<Document, "_id"> {
   _id: string;
   schemaVersion?: number;
   generationMode?: string;
